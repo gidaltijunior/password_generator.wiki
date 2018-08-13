@@ -9,7 +9,7 @@ Download or clone the code, extract the code somewhere in your computer, open a 
 `python main.py`
 
 ### Is there any requirement?
-It requires Python 3 to be installed.<br>
+It requires Python 3 installed on your computer.<br>
 It was tested on Ubuntu Gnome 16.04 (Linux) and Windows 10, with Python 3.5 and 3.6.<br>
 There is no specific hardware requirement, it is simply too light and simple to require anything better than a Raspberry Pi (I think).
 
