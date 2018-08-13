@@ -1,4 +1,4 @@
-# Welcome to the Headache Diary wiki!
+# Welcome to the Password Generator wiki!
 ## FAQ (Frequent Asked Questions):
 ### Does the application have any dependency to run?
 No, it only uses standard Python libraries.
